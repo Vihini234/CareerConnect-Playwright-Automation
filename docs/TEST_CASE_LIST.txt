@@ -1,0 +1,42 @@
+Listing tests:
+  [setup] › auth.setup.js:9:1 › authenticate as student
+  [chromium] › application-submit-api.spec.js:26:3 › Application Submission API Tests › Should reject application without login
+  [chromium] › application-submit-api.spec.js:41:3 › Application Submission API Tests › Should submit an application successfully
+  [chromium] › application-submit-api.spec.js:70:3 › Application Submission API Tests › Should reject duplicate application
+  [chromium] › applications-api.spec.js:28:3 › Applications API Tests › Should reject student applications request without token
+  [chromium] › applications-api.spec.js:34:3 › Applications API Tests › Should reject company applications request without token
+  [chromium] › applications-api.spec.js:42:3 › Applications API Tests › Should reject student access to company applications
+  [chromium] › applications-api.spec.js:54:3 › Applications API Tests › Should reject student from updating application status
+  [chromium] › applications-api.spec.js:71:3 › Applications API Tests › Should allow company to retrieve its applications
+  [chromium] › applications-api.spec.js:89:3 › Applications API Tests › Should reject an invalid application status
+  [chromium] › applications-api.spec.js:108:3 › Applications API Tests › Should reject updating a nonexistent application
+  [chromium] › applications-api.spec.js:127:3 › Applications API Tests › Should reject an update when status is missing
+  [chromium] › applications.spec.js:6:1 › student can open application tracker
+  [chromium] › auth.spec.js:8:1 › student can open registration screen
+  [chromium] › auth.spec.js:18:1 › login form validates required fields
+  [chromium] › auth.spec.js:40:1 › user cannot login with an invalid email
+  [chromium] › auth.spec.js:54:1 › user cannot login with an incorrect password
+  [chromium] › jobs-api.spec.js:9:3 › Jobs API Tests › Should retrieve all available jobs
+  [chromium] › jobs-api.spec.js:25:3 › Jobs API Tests › Should search jobs by keyword
+  [chromium] › jobs-api.spec.js:50:3 › Jobs API Tests › Should filter jobs by category
+  [chromium] › jobs.spec.js:6:1 › jobs page displays search and filter controls after login
+  [chromium] › login-api.spec.js:28:3 › Login API Tests › Should login successfully with valid credentials
+  [chromium] › login-api.spec.js:48:3 › Login API Tests › Should reject an incorrect password
+  [chromium] › login-api.spec.js:62:3 › Login API Tests › Should reject an unknown email
+  [chromium] › login-api.spec.js:74:3 › Login API Tests › Should reject an empty password
+  [chromium] › profile.spec.js:6:1 › profile page exposes student profile form
+  [chromium] › registration-api.spec.js:9:3 › Registration API Tests › Should register a student successfully
+  [chromium] › registration-api.spec.js:30:3 › Registration API Tests › Should reject registration without a name
+  [chromium] › registration-api.spec.js:49:3 › Registration API Tests › Should reject a short password
+  [chromium] › registration-api.spec.js:64:3 › Registration API Tests › Should reject an invalid account type
+  [chromium] › registration.spec.js:7:1 › registration page displays all required fields
+  [chromium] › registration.spec.js:19:1 › registration form requires a full name
+  [chromium] › saved-jobs-api.spec.js:26:3 › Saved Jobs API Authentication Tests › Should reject saved jobs request without a token
+  [chromium] › saved-jobs-api.spec.js:32:3 › Saved Jobs API Authentication Tests › Should reject save job request without a token
+  [chromium] › saved-jobs-api.spec.js:38:3 › Saved Jobs API Authentication Tests › Should reject remove saved job request without a token
+  [chromium] › saved-jobs-api.spec.js:44:3 › Saved Jobs API Authentication Tests › Should reject request with an invalid token
+  [chromium] › saved-jobs-api.spec.js:56:1 › Should return an empty saved jobs list for a new student
+  [chromium] › saved-jobs-api.spec.js:75:1 › Should save and remove a job successfully
+  [chromium] › saved-jobs.spec.js:6:1 › student can open saved opportunities
+  [chromium] › student-journey.spec.js:12:1 › new student can search, save and apply for a job end to end
+Total: 40 tests in 14 files
